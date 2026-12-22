@@ -1,37 +1,17 @@
 # 에이전트와 함께 일한 뒤에 남는 일
 
-**점검하고, 바꾸고, 내리는 법**
+**점검하고, 바꾸고, 내리는 법** · 김상기 · 초안 v0.1.0 (저자 검토 전)
 
-김상기
+업무용 AI 에이전트를 연 뒤에 남는 일을 공개 사례로 정리한 책입니다.
 
-## 차례
+- [웹에서 읽기](https://ksangki.github.io/agent-ops/)
+- [EPUB 내려받기](https://ksangki.github.io/agent-ops/epub/%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%99%80-%ED%95%A8%EA%BB%98-%EC%9D%BC%ED%95%9C-%EB%92%A4%EC%97%90-%EB%82%A8%EB%8A%94-%EC%9D%BC-v0.1.0.epub)
+- [발표자료 (45장)](https://ksangki.github.io/agent-ops/presentation/)
+- [발표 영상 (13분)](https://ksangki.github.io/agent-ops/media/talk.mp4)
+- [발표 오프닝 영상 (75초)](https://ksangki.github.io/agent-ops/media/opening.mp4)
+- [홍보 영상 (22초)](https://ksangki.github.io/agent-ops/media/promo.mp4)
+- [책 소개](BOOK.md)
 
-- [서문](00-서문.md)
-- [1장. 계속할지 묻는 날에 쓸 답은 출시 전에 모은다](01장.md)
-- [2장. 막아야 할 일은 실행 경로부터 만들지 않는다](02장.md)
-- [3장. 닫힌 문의에 답이 남아 있다](03장.md)
-- [4장. 첫 실패 11건은 모두 테스트의 잘못이었다](04장.md)
-- [5장. 사람이 확인한다고 적기 전에 볼 곳을 정한다](05장.md)
-- [6장. 담당자는 키를 내줄 때 함께 적는다](06장.md)
-- [7장. 모델을 바꾸자 제목이 인사말로 바뀌었다](07장.md)
-- [8장. 실행 환경을 끄기 전에 남은 작업과 이용자부터 확인한다](08장.md)
-- [9장. 월요일 아침에는 한 장으로 에이전트를 돌본다](09장.md)
-- [맺음말과 참고문헌](10-맺음말과-참고문헌.md)
+## 라이선스
 
----
-
-## 판권
-
-**에이전트와 함께 일한 뒤에 남는 일: 점검하고, 바꾸고, 내리는 법**  
-**판본:** v0.1.0 (저술 원고, 공개 전)  
-**작성일:** 2026-12-22  
-**저자:** 김상기  
-**식별자:** urn:uuid:60678407-aa84-45a4-9163-35dc986116ea  
-
-### 라이선스
-
-이 책은 **CC BY-NC-SA 4.0** 라이선스로 배포할 예정이다. 전문은 [Creative Commons 저작자표시-비영리-동일조건변경허락 4.0 국제](https://creativecommons.org/licenses/by-nc-sa/4.0/)에서 볼 수 있다.
-
-### 출처
-
-이 책은 [book-writer](https://github.com/ksangki/book-writer) 하네스 v2.5.1로 AI의 도움을 받아 썼다. 본문의 그림 9개는 하네스의 그림 스크립트로 그린 도식이다. 장마다 실린 삽화 9점은 저자의 컴퓨터에서 Draw Things 앱의 이미지 생성 모델로 그린 상상 장면이다.
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)
